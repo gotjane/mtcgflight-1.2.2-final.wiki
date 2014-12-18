@@ -1,0 +1,1 @@
+Flight, the news hack for MyTCG, will no longer be updated. Others may pick up the project, but I do not have time for it, and there's only so much expanding one can do. There is still a lot that could be done with it, but I'm leaving that for another someone.

@@ -1,0 +1,1 @@
+Flight is no longer supported, but if you need support and this Wiki does not suffice, you can find me at [dev.](http://dev.)

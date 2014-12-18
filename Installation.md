@@ -9,7 +9,7 @@ If you receive errors, please look over the `db.php` file and make sure your set
 
 ### Settings
 The settings in the `db.php` file look like this:
-`/*
+```/*
 // This file prevents you from having to repeat this info!
 // MySQL database info
 // ASK YOUR HOST IF YOU ARE UNSURE!
@@ -19,8 +19,11 @@ The settings in the `db.php` file look like this:
 // $db_user = the database user
 */
 mysql_connect ('$db_server', '$db_user', '$db_password') ;
-mysql_select_db ('$db_database');`
+mysql_select_db ('$db_database');```
+
 The section you should change is not what is in the comments, but what is as followed:
-`mysql_connect ('$db_server', '$db_user', '$db_password') ;
-mysql_select_db ('$db_database');`
+
+```mysql_connect ('$db_server', '$db_user', '$db_password') ;
+mysql_select_db ('$db_database');```
+
 Changing the table names will only break the script, so let's not do that, okay? ;)

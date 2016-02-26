@@ -1,1 +1,3 @@
-Flight is no longer supported, but if you need support and this Wiki does not suffice, you can find me at [dev.](http://dev.)
+Flight is no longer supported by me, Liz.
+
+It is recommended you download the updated version from [Nina](http://nation.magical-me.net/), who now manages Flight (as "Flight Hijacked").

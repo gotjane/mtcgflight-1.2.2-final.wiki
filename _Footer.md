@@ -1,1 +1,1 @@
-Need more help? Download the supported version from [Nina](http://nation.magical-me.net/).
+Using this version is not recommended. Download the supported version from [Nina](http://nation.magical-me.net/).
